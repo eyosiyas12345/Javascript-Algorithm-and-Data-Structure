@@ -1,0 +1,5 @@
+button{
+  border: 3px solid var(--button-border-color);
+  background-image: linear-gradient(var(--button-upper-bg-color),var(--button-lower-bg-color));
+  cursor: pointer;
+}
